@@ -2,6 +2,7 @@
 
 Approved: <date> at commit `<sha>`
 Sources: `docs/specs/<spec-slug>.md`, or the request of <date>
+Postman: `postman/<project>.postman_collection.json`, or `none — <reason> (approved <date>)`
 
 ## Goal
 **Goal:** ...

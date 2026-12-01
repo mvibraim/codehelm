@@ -35,8 +35,9 @@ If the project is not a Git repository, stop and ask the engineer to run `git in
 ### Phase B — Implement
 
 1. **Test first:** write unit and integration tests for the linked acceptance criteria, including failure and edge cases, and confirm they fail for the expected reason. A task with no behavior to test first, such as test setup, says so in the handoff.
-2. Implement only this task until they pass, following repository conventions, the plan's decisions and their ADRs. Update the docs the change affects.
-3. If a new design decision is needed, set `BLOCKED — <reason>` and stop: it needs an ADR, so point to `/codehelm:plan-tasks <plan-name>` to amend the plan.
+2. **Postman:** when the task adds, changes or removes an endpoint, update the plan's `Postman` collection (create it, with `local` and `staging` environments, if missing): a folder per API resource, a request per endpoint and case, `pm.test` assertions naming their `AC-###`, `{{baseUrl}}` and empty secrets as environment variables, and requests that create and delete their own data. Don't run it; check the files parse as JSON.
+3. Implement only this task until the tests pass, following repository conventions, the plan's decisions and their ADRs. Update the docs the change affects.
+4. If a new design decision is needed, set `BLOCKED — <reason>` and stop: it needs an ADR, so point to `/codehelm:plan-tasks <plan-name>` to amend the plan.
 
 ### Phase C — Verify
 
