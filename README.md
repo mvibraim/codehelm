@@ -75,7 +75,7 @@ Use Opus at `high` effort for `/codehelm:specify` and `/codehelm:plan-tasks`, an
 3. **One task per run and per pull request.** A task goes from `NOT STARTED` to `READY FOR HUMAN REVIEW` (every check passed) to `DONE` (you accepted it), or to `BLOCKED — <reason>`. `/codehelm:implement` takes the task on the current branch, or the next one whose dependencies are `DONE`.
 4. **Tests gate every task.** The plan's test commands are approved with the plan and run before editing (except what a setup task creates and a resumed task's own tests) and after. A failure the task didn't cause blocks it.
 5. **Evidence, not claims.** Only `/codehelm:audit` marks a requirement `VERIFIED`, never takes "tests passed" as proof and never changes code or task status.
-6. **API changes update one Postman collection.** For an HTTP API, every task that adds, changes or removes an endpoint updates `postman/<project>.postman_collection.json`, one folder per API resource. CodeHelm never runs it: import it with `postman/local.postman_environment.json` or `postman/staging.postman_environment.json`, fill in the empty secrets and run it. Requests create and delete their own data, so staging stays clean.
+6. **API changes update one Postman collection.** For an HTTP API, every task that adds, changes or removes an endpoint updates `postman/<project>.postman_collection.json`, one folder per API resource. CodeHelm never runs it: import it with `postman/local.postman_environment.json` or `postman/staging.postman_environment.json`, fill in any empty secrets and run it.
 
 ## Git flow
 
