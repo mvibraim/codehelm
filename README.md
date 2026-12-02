@@ -83,7 +83,7 @@ One feature takes, in order:
 
 1. **Spec** (optional): `docs/specify-<spec-slug>`, one commit, one pull request. Merge it before you approve the plan.
 2. **Plan**: `docs/plan-<plan-name>`, with `plan.md` and its new ADRs. Merge it before the first task. A plan with no new ADR and at most two tasks commits on the first task's branch instead.
-3. **Tasks**: one branch per task, named in the plan, each with one commit and one pull request. Reply "accepted" before you commit, so `DONE` lands in that commit. Start each branch from the default branch once its dependencies merge; independent tasks can run in parallel.
+3. **Tasks**: one branch per task, named in the plan, each with one commit and one pull request. Reply "accepted" before you commit, so `DONE` lands in that commit. If you commit without it, the next `/codehelm:implement` offers to set `DONE`. Start each branch from the default branch once its dependencies merge; independent tasks can run in parallel.
 4. **Audit**: the full audit's `verification.md` ships in the last task's pull request, or on `docs/audit-<plan-name>` when run from the default branch.
 
 ## License

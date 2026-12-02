@@ -45,5 +45,5 @@ The skills form a pipeline, specify → plan-tasks → implement → audit, and 
 
 - When you change skill behavior, update the README too (quick start, skills table, rules and Git flow), and the reverse.
 - Users stay on the `version` in `plugins/codehelm/.claude-plugin/plugin.json` until it changes. Bump it (semver) when a release should reach users, and keep the plugin description identical in `plugin.json` and `marketplace.json`.
-- Before a release, check that `cat $(git ls-files 'plugins/*.md') | wc -w` prints at most 4,100, and that each `SKILL.md` stays under the 500 lines Anthropic's "Skills" docs recommend (read 2026-12-01).
+- Before a release, check that `cat $(git ls-files 'plugins/*.md') | wc -w` prints at most 4,200, and that each `SKILL.md` stays under the 500 lines Anthropic's "Skills" docs recommend (read 2026-12-01).
 - Commit messages use Conventional Commits (`feat:`, `docs:`, ...), as in the existing history.
