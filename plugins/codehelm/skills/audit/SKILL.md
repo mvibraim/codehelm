@@ -31,7 +31,7 @@ If the project is not a Git repository, end the run asking the engineer to run `
 1. Read `docs/plans/<plan-name>/plan.md`, its linked ADRs and any `verification.md`. If the plan is missing, report it. Audit the requirements of the spec on the `Sources` line, minus those out of scope, plus the plan's Requirements table. Find a task's commits with `git log --grep "Task: <plan-name>/<task-id>"` and uncommitted work with `git status --short` and `git diff`.
 2. For each source, run `git diff <sha> -- <source>` with the commit on the `Approved` line, and flag any change.
 3. Run the plan's **Test commands** and the tasks' **Extra checks**, or read their actual reports. A test name or a claim that tests passed is not proof. Record commands, output summary and revision.
-4. Look for requirements without tasks, code without a requirement, stale docs, code that contradicts an accepted ADR, a linked ADR that is missing or superseded, missing edge cases, assertions that don't test the business rule, and test commands that miss a suite the change needs.
+4. Look for requirements without tasks, code without a requirement, stale docs, code that contradicts an accepted ADR, a linked ADR that is missing or superseded, missing edge cases, assertions or eval graders that don't test the business rule, and test commands that miss a suite the change needs.
 5. Report as a finding any task status the evidence contradicts, such as `DONE` with failing checks or `NOT STARTED` with code. Never change a task status.
 
 ### Phase B — Verify each criterion

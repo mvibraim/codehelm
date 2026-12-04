@@ -12,6 +12,7 @@ Postman: `postman/<project>.postman_collection.json`, or `none — <reason> (app
 - Unit: `<command>`, or `<command>` (created by S01) when the setup task creates it
 - Integration: `<command>`, or `none — <reason> (approved <date>)`
 - Build / lint: `<command>`
+- Evals: `<command>`, each case passing <n> of <runs> runs, or none
 
 ## Requirements
 | ID | Requirement, or Given / When / Then | Basis |

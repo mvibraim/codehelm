@@ -19,7 +19,7 @@ Input: $ARGUMENTS
 2. Read the specs under `docs/specs/` and other relevant domain docs so you don't contradict them. If a spec already covers the feature, propose updating it and show the differences. Read code only to clarify existing behavior.
 3. Name the business features the brief covers, such as capture and refunds, never technical layers such as the API. Extract the problem, actors, goals, scope, requirements, business rules, quality constraints, examples and delivery restrictions.
 4. Label every item `EXPLICIT` (from a named source), `ASSUMPTION` (approved by the engineer) or `PROPOSED` (not yet approved). Keep the sources' IDs and assign `FR-###`, `BR-###`, `NFR-###` and `AC-###` where needed. Cite the source path and heading, or `§ Source brief` for a brief given in chat.
-5. Where relevant, find conflicts, missing state transitions, unclear errors, retries, concurrency, authorization and scope limits. Never invent rules, SLA numbers, permissions or features to fill the template; write `TBD` for an unknown number.
+5. Where relevant, find conflicts, missing state transitions, unclear errors, retries, concurrency, authorization, scope limits and, for AI behavior, actions that need a person, untrusted inputs and the required success rate. Never invent rules, SLA numbers, permissions or features to fill the template; write `TBD` for an unknown number.
 
 ### Phase B — Clarify
 
