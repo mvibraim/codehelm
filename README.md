@@ -36,21 +36,21 @@ To update, run `claude plugin update codehelm@codehelm`, or turn on auto-update 
   you       1 per key, 2 JSON error, 3 in-memory
   CodeHelm  plan: S01 per-key limit, S02 JSON 429; tests npm test, npm run test:int; ADR-0004
   you       approve
-  CodeHelm  wrote docs/plans/rate-limiting/plan.md and docs/adr/0004-in-memory-limiter.md
-you: commit on docs/plan-rate-limiting, merge its pull request, start feat/rate-limiting-s01-per-key
+  CodeHelm  wrote docs/plans/0001-rate-limiting/plan.md and docs/adr/0004-in-memory-limiter.md
+you: commit on docs/plan-0001-rate-limiting, merge its pull request, start feat/0001-rate-limiting-s01-per-key
 /clear
 /model sonnet
 /effort medium
-/codehelm:implement rate-limiting
+/codehelm:implement 0001-rate-limiting
   CodeHelm  S01: baseline green, 4 new tests fail, implemented, all checks pass
   you       accepted
-  CodeHelm  git add src/limiter.ts test/limiter.test.ts docs/plans/rate-limiting/plan.md
-            git commit -m 'feat: add per-key rate limiter' -m 'Task: rate-limiting/S01'
-you: run them, merge S01's pull request, start feat/rate-limiting-s02-json-429
+  CodeHelm  git add src/limiter.ts test/limiter.test.ts docs/plans/0001-rate-limiting/plan.md
+            git commit -m 'feat: add per-key rate limiter' -m 'Task: 0001-rate-limiting/S01'
+you: run them, merge S01's pull request, start feat/0001-rate-limiting-s02-json-429
 /clear
-/codehelm:implement rate-limiting      # S02, same loop, you commit
+/codehelm:implement 0001-rate-limiting      # S02, same loop, you commit
 /clear
-/codehelm:audit rate-limiting          # runs on Opus at high by itself
+/codehelm:audit 0001-rate-limiting          # runs on Opus at high by itself
   CodeHelm  9 VERIFIED, 0 findings: ready for delivery
 you: commit verification.md, open S02's pull request
 ```
@@ -65,6 +65,8 @@ Each handoff ends with a **Next** block that spells out your steps. Skills hand 
 | `/codehelm:plan-tasks <request, spec or plan>` | `docs/plans/<plan-name>/plan.md` and an ADR in `docs/adr/` per lasting decision | questions, then approval |
 | `/codehelm:implement <plan> [task]` | tests, then code for one task | review, until you reply "accepted"; earlier only when something is off |
 | `/codehelm:audit [plan] [task]` | `verification.md` | never |
+
+Spec and plan names start with the next free number, like ADRs, such as `0001-rate-limiting`, so their order shows.
 
 Use Opus at `high` effort for `/codehelm:specify` and `/codehelm:plan-tasks`, and Sonnet at `medium` for `/codehelm:implement`; each skill notes a mismatch in one line. `/codehelm:audit` runs on Opus at `high` by itself, in a fresh subagent.
 
