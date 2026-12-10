@@ -12,7 +12,7 @@
   <strong>Let Claude write the code. You steer the ship.</strong>
 </p>
 
-CodeHelm is a Claude Code plugin that takes a change from brief to delivery in four skills (specify, plan, implement, audit), stops for your approval at each gate and ships one tested task per pull request.
+CodeHelm is a Claude Code plugin that takes a change from brief to delivery in four skills, specify → plan-tasks → implement → audit, stops for your approval at each gate and ships one tested task per pull request.
 
 ## Install
 
